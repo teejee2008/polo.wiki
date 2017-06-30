@@ -2,7 +2,7 @@
 
 Following actions are available from the right-click menu of ISO files:
 
-[![](images/polo_iso_actions.png)](images/polo_iso_actions.png) 
+![](../images/iso_actions.png)
 
 ## 1. Mount USB Device
 
@@ -18,11 +18,11 @@ This action boots the selected ISO file in a virtual machine. The VM will be sta
 
 This action writes the selected ISO file to the selected USB device. Useful for creating bootable pen drives; it saves you the trouble of starting another application for writing the ISO. 
 
-[![](images/polo_iso_write.png)](images/polo_iso_write.png) 
+![](../images/iso_write.png)
 
 The write operation is fast and displays detailed progress info with estimated time remaining.
 
-[![](images/polo_iso_write_progress.png)](images/polo_iso_write_progress.png)    
+![](../images/iso_write_progress.png)
 
 **Notes:**
 
