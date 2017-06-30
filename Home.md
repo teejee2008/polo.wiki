@@ -1,11 +1,11 @@
 * Introduction
 
 * File Context Menu
-  * [PDF Actions](PDF-Actions.md)
+  * [PDF Actions](PDF-Actions)
 
-  * [KVM Actions](KVM-Actions.md)
+  * [KVM Actions](KVM-Actions)
 
-  * [ISO Actions](ISO-Actions.md)
+  * [ISO Actions](ISO-Actions)
 
 
 
