@@ -43,4 +43,5 @@ Donation features have been moved to a separate package ***polo-donation-plugins
 * **ContextMenu:** Option was added to *Open With* and *Set Default* submenu for selecting an application that is not registered for the selected file type. Use the *Other* menu item to select from a list of all installed applications.
 * **KVM:** Option was added to Settings window to limit the CPU usage
 * **Wiki:** New GitHub wiki was created for documentation 
-* Various other fixes and improvements.
+* **Wiki:** List of changes will be displayed in web browser after updating to new version of Polo. Changelog button was added to *About* window.
+* Various other fixes and improvements
