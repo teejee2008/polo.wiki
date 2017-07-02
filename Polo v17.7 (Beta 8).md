@@ -30,6 +30,10 @@ Option was added to context menu to write ISO file to the USB device.
 
 Donation features have been moved to a separate package ***polo-donation-plugins***. This package is complimentary and will be shared by email with users who have donated to this project or contributed in other ways such as translations, code changes, etc. Users can make a donation for $10 or more via PalPal to receive the donation plugins by email.
 
+### New Installer
+
+The installer has been completely rewritten and is now both easier to use and compatible with more Linux distributions. Required packages will be installed at one go instead of installing one by one. It will warn if required packages are missing in the repositories, or if user tries to run the 64-bit installer on a 32-bit system. It supports **dnf** and **yum** on Fedora / RedHat based distributions, **pacman** on Arch based, and **apt** on Debian / Ubuntu based distributions.
+
 ### Miscellaneous
 
 * **Fixed:** Renamed items sometimes disappear when folder is reloaded
