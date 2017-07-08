@@ -1,4 +1,5 @@
 * Introduction
+* [Installation](Installation)
 * File Context Menu
   * [PDF Actions](PDF-Actions)
 
