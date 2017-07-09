@@ -1,6 +1,6 @@
 * Introduction
 * [Installation](Installation)
-* [Selection & Filtering](Selection-Filtering)
+* [Selection & Filtering](Selection-&-Filtering)
 * File Context Menu
   * [Image Actions](Image-Actions)
   * [PDF Actions](PDF-Actions)
