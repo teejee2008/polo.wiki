@@ -39,6 +39,7 @@ Image files can be modified using options in the right-click context menu:
 * **Fixed:** Icon was missing in device dropdown for locked/encrypted devices 
 * **Fixed:** Pasting items into a partition's root folder can throw an error
 * A default name will be populated in input dialog for *New File* and *New Folder* actions
+* Added Dutch translation by Heimen Stoffels
 * Various other fixes and improvements
 
 # Donate
