@@ -24,7 +24,7 @@ Polo provides options to modify image files from the right-click menu.
 
 ## Replace Original Files
 
-These actions create a new file in the current folder. Original files are not modified. This can sometimes be inconvenient when working with a large number of files. There's an option in ***Settings > Advanced*** to replace the original file for each action. If selected, the original file will be trashed, and replaced by the new file on success.
+These actions create a new file in the current folder. Original files are not modified. This can sometimes be inconvenient when working with a large number of files. There's an option in ***Settings > Advanced*** to replace the original file for each action. If selected, the original file will be deleted, and replaced by the new file on success.
 
 ![](images/image_replace.png)
 
