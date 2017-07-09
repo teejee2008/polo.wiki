@@ -24,15 +24,19 @@ Polo provides options to modify PDF files from the right-click menu.
 
 ## Replace Original Files
 
-The PDF actions create a new file in the current folder. Original files are not modified. This can sometimes be inconvenient when working with a large number of PDF files, as the original files need to be deleted manually and the new files need to be renamed to the original name. There's an option in ***Settings > Advanced*** to replace the original file for each action. If selected, the original file will be trashed, and replaced by the modified file on success.
+These actions create a new file in the current folder. Original files are not modified. This can sometimes be inconvenient when working with a large number of files. There's an option in Settings > Advanced to replace the original file for each action. If selected, the original file will be trashed, and replaced by the new file on success.
 
 ![](images/pdf_replace.png)
 
 ## Dependencies
 
-These options are powered by **_pdftk_** and **_ghostscript_**. You will be prompted to install missing packages when you try to use an action that depends on the missing utility.
+These actions are powered by **_pdftk_** and **_ghostscript_** which are available on most Linux distributions.
 
-## Modifying Documents
+You will be prompted to install missing packages when you try to use an action that depends on a missing utility.
+
+## Usage Tips
+
+### Modifying Pages in PDF Documents
 
 *Split* and *Merge* options can be combined to add, remove and re-arrange pages: 
 * First **Split** the document you wish to modify. You will get one file for each page.
