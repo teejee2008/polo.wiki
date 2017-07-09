@@ -1,4 +1,4 @@
-### Selection & Filtering
+## Selection & Filtering
 
 Items can be selected and filtered by name. This makes it easier to find and select items in large folders.
 
