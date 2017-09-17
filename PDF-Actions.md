@@ -3,7 +3,7 @@
 
 ## Context Menu Actions
 
-> *Note: These actions will be visible only if the package '**polo-donation-plugins**' are installed. This package is complimentary for users who have contributed to this project. You can make a donation for $10 or more via PayPal to receive the plugin by email.*
+> *Note: This action will be visible only if the package '**polo-donation-plugins**' is installed. This package is complimentary for users who have contributed to this project. You can make a donation for $10 or more via PayPal to receive the plugins by email.*
 
 Polo provides options to modify PDF files from the right-click menu.
 
@@ -41,9 +41,9 @@ You will be prompted to install missing packages when you try to use an action t
 *Split* and *Merge* options can be combined to add, remove and re-arrange pages: 
 * First **Split** the document you wish to modify. You will get one file for each page.
 * Delete pages by deleting files
-    * Re-arrange pages by renaming files in the required order
-    * Rotate any pages (if needed) using the **Rotate** submenu
-    * Finally select the files and use the **Merge** option to create a new PDF document
+* Re-arrange pages by renaming files in the required order
+* Rotate any pages (if needed) using the **Rotate** submenu
+* Finally select the files and use the **Merge** option to create a new PDF document
 
 ![](animations/pdf_modify.gif)
 

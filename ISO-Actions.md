@@ -14,7 +14,7 @@ This action boots the selected ISO file in a virtual machine. The VM will be sta
 
 ## 3. Write ISO to USB Device (Donation Feature)
 
-> *Note: This action will be visible only if the package '**polo-donation-plugins**' are installed. This package is complimentary for users who have contributed to this project. You can make a donation for $10 or more via PayPal to receive the plugin by email.*
+> *Note: This action will be visible only if the package '**polo-donation-plugins**' is installed. This package is complimentary for users who have contributed to this project. You can make a donation for $10 or more via PayPal to receive the plugins by email.*
 
 This action writes the selected ISO file to the selected USB device. Useful for creating bootable pen drives; it saves you the trouble of starting another application for writing the ISO. 
 

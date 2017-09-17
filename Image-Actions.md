@@ -3,7 +3,7 @@
 
 ## Context Menu Actions
 
-> *Note: These actions will be visible only if the package '**polo-donation-plugins**' are installed. This package is complimentary for users who have contributed to this project. You can make a donation for $10 or more via PayPal to receive the plugin by email.*
+> *Note: This action will be visible only if the package '**polo-donation-plugins**' is installed. This package is complimentary for users who have contributed to this project. You can make a donation for $10 or more via PayPal to receive the plugins by email.*
 
 Polo provides options to modify image files from the right-click menu.
 
