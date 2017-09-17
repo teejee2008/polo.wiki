@@ -194,8 +194,6 @@ Actions were moved to a context menu. A new action was added to follow symlinks 
 
 # Donate
 
-This application is developed by a single developer working in his spare time. By making a contribution you can ensure that this application continues to be developed and maintained.
-
 Polo includes a few extra features and plugins for people who have contributed to the project through donations, translations, etc. You can make a donation for $10 or more via PayPal to receive the plugins by email. Your contributions will help keep the project alive and support future development.
 
 **PayPal** ~ If you find this application useful and wish to say thanks, you can buy me a coffee by making a donation with Paypal.
