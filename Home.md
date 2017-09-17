@@ -1,6 +1,9 @@
 * Introduction
 * [Installation](Installation)
 * [Selection & Filtering](Selection-&-Filtering)
+* [Remote Locations](Remote-Locations)
+* [Cloud Storage](Cloud-Storage)
+* [Video Downloads](Video-Downloads)
 * File Context Menu
   * [Image Actions](Image-Actions)
   * [PDF Actions](PDF-Actions)

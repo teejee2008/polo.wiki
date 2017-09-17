@@ -8,7 +8,7 @@
 
 Adds a context menu action for writing bootable ISO files to USB drives. Useful for creating pen drives for installing Linux or Windows.
 
-[Wiki Page](ISO-Actions)
+[Read More...](ISO-Actions)
 
 ![](images/iso_write.png)
 
@@ -18,7 +18,7 @@ Adds a context menu action for writing bootable ISO files to USB drives. Useful 
 
 Adds context menu actions for image files.
 
-[Wiki Page](Image-Actions)
+[Read More...](Image-Actions)
 
 ![](images/image_actions.png)
 
@@ -38,7 +38,7 @@ Adds context menu actions for image files.
 
 Adds context menu actions for PDF files.
 
-[Wiki Page](PDF-Actions)
+[Read More...](PDF-Actions)
 
 ![](images/pdf_actions.png)
 
@@ -55,6 +55,18 @@ Adds context menu actions for PDF files.
 - **Optimize** - Creates PDFs optimized for screen, ebook, printing, etc.
 
 ![](animations/pdf_modify.gif)
+
+## Video Download Plugin
+
+Adds support for downloading videos from websites via [youtube-dl](https://github.com/rg3/youtube-dl).
+
+Simply copy the web page URL and paste it into any folder. List of available formats will be displayed. Select the desired format from the list and click *Download* to begin. File will be saved in the same folder.
+
+More than [1000 websites](https://github.com/rg3/youtube-dl/blob/master/docs/supportedsites.md) are supported by [Youtube-dl](https://github.com/rg3/youtube-dl).
+
+[Read More...](Video-Downloads)
+
+![](animations/video_downloads.gif)
 
 # Donate
 
