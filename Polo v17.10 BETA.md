@@ -41,10 +41,10 @@ Polo includes a few extra features and plugins for people who have contributed t
 
 **Patreon** ~ You can also sign up as a sponsor on Patreon.com. As a patron you will get access to beta releases of new applications that I'm working on. You will also get news and updates about new features that are not published elsewhere.
 
-[![](https://2.bp.blogspot.com/-DNeWEUF2INM/WINUBAXAKUI/AAAAAAAAFmw/fTckfRrryy88pLyQGk5lJV0F0ESXeKrXwCLcB/s200/patreon.png)](https://www.patreon.com/teejeetech)
+[![](https://cdn-images-1.medium.com/max/800/0*2pFd6khtK4_XdSJW.png)](https://www.patreon.com/teejeetech)
 
 **Bitcoin** ~ You can send bitcoins at this address or by scanning the QR code below:
 
 ```1KdEyJjkuEW8aZWjenf4x5uEeHo9VTYqio```
 
-![](images/bitcoin_qr_code_timeshift.png)
+![](https://cdn-images-1.medium.com/max/800/1*DjKYKDBGEwjywGFbmV4Z2g.png)

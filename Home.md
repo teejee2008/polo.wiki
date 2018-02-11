@@ -4,6 +4,7 @@
 * [Remote Locations](Remote-Locations)
 * [Cloud Storage](Cloud-Storage)
 * [Video Downloads](Video-Downloads)
+* [Checksum & Hashing](Checksum-&-Hashing)
 * File Context Menu
   * [Image Actions](Image-Actions)
   * [PDF Actions](PDF-Actions)
