@@ -1,5 +1,6 @@
 * Introduction
 * [Installation](Installation)
+* [Installation - Donation Plugins](Installation-Donation-Plugins)
 * [Selection & Filtering](Selection-&-Filtering)
 * [Remote Locations](Remote-Locations)
 * [Cloud Storage](Cloud-Storage)
