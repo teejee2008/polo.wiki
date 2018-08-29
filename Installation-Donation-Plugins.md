@@ -11,7 +11,7 @@ Run one of the following commands in a terminal window:
 sudo apt install ./polo-donation-plugins*amd64.deb
 
 # 32-bit
-sudo apt install ./polo-donation-plugins*amd64.deb
+sudo apt install ./polo-donation-plugins*i386.deb
 ```
 
 If you don't know your system architecture use the 64-bit version.
